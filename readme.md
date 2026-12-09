@@ -50,6 +50,7 @@
 - [three.js](https://threejs.org/) [Web]
 - [Paper.js](http://paperjs.org/) [Web]
 - [p5.js](https://p5js.org/) [Web]
+- [Play Color by Number](https://playcolorbynumber.com/) [Web] - Browser-local Voronoi and shared-arc vector puzzle generator with perceptual OKLab quantization.
 - [Scriptographer](https://scriptographer.org/)
 - [Unity](https://unity3d.com/) [Mac, Win]
 - [KodeLife](https://hexler.net/software/kodelife) [Mac, Win, Linux]
